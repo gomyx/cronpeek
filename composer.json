@@ -1,0 +1,20 @@
+{
+    "name": "gomyx/cronpeek",
+    "description": "Cron expression next-run calculator for PHP: lists the next times a five-field crontab line will fire, with ranges, steps and lists.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "experimental"
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "CronPeek\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
